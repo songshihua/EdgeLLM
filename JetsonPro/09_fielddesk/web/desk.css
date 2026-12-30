@@ -1,0 +1,13 @@
+*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#183144;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+header,main{padding:18px max(4%,(100% - 1450px)/2)}header,#login,#stats{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{background:#102b39;color:white;letter-spacing:1px}#login{margin-left:auto}#login input{width:220px}
+#stats{margin:14px 0}#stats div{flex:1;min-width:90px;background:white;border-top:3px solid #168376;padding:8px 15px}strong{display:block;font-size:24px}
+.layout{display:grid;grid-template-columns:1fr 1.2fr 1.65fr;gap:16px;align-items:start}
+article{background:white;padding:20px;border:1px solid #dae4e9;min-width:0;border-radius:6px}
+h2{margin:0 0 16px;font-size:19px}p,small{color:#516979}input,select,textarea,button{font:inherit;border:1px solid #cbd9df;border-radius:5px;padding:8px 11px}
+input,textarea,select{display:block;width:100%;margin:4px 0 14px;background:#fbfcfd;color:inherit}textarea{min-height:96px}
+#login input{margin:0;color:#183144}button{background:#106d66;color:white;cursor:pointer;border-color:transparent}button:hover{background:#105350;color:white}
+#list button{width:100%;text-align:left;background:#f3f7f8;color:#24404b;margin:0 0 8px;overflow-wrap:anywhere}#list button.active{background:#d9f1eb;border-left:4px solid #157666}
+#detail,#history{overflow-wrap:anywhere;white-space:pre-wrap}blockquote{margin:16px 0;background:#fff6df;border-left:3px solid #d49a30;padding:12px}
+#history{margin-top:20px;font-size:13px;color:#516979}#msg{color:#965210}button:disabled{opacity:.4}label{font-weight:600}input,textarea{font-weight:400}
+@media(max-width:940px){.layout{grid-template-columns:1fr}#login{margin-left:0}}

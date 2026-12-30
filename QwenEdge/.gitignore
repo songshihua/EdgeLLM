@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.gguf
+*.gguf.part
+models/
+vendor/
+runs/
+jetson-results*/
+.env
+*.log
+qwenedge-*.tar

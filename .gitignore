@@ -1,0 +1,67 @@
+# Local experiments, original notes, downloads and third-party tools
+/work/
+/jetson-results/
+/assets/images/
+/assets/labels/
+/assets/models/
+vendor/
+runs/
+var/
+build/
+dist/
+node_modules/
+
+# Model weights, inference engines and intermediate files
+*.gguf
+*.onnx
+*.engine
+*.plan
+*.safetensors
+*.pth
+*.pt
+*.bin
+*.part
+*.imatrix
+
+# Local records, databases and deployment bundles
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.exe
+*.dll
+*.so
+
+# Machine-specific settings and credentials
+.env
+.env.*
+!.env.example
+*.env
+*.local
+.ssh/
+*.pem
+*.key
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Python, editors and operating systems
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

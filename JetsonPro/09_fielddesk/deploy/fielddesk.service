@@ -1,0 +1,20 @@
+[Unit]
+Description=FieldDesk local review
+After=network.target
+
+[Service]
+User=jetson
+WorkingDirectory=/home/jetson/JetsonPro/09_fielddesk
+EnvironmentFile=/etc/fielddesk.env
+ExecStart=/usr/bin/python3 app.py --mode live --db /var/lib/fielddesk/desk.db
+Restart=on-failure
+RestartSec=5
+StateDirectory=fielddesk
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+
+[Install]
+WantedBy=multi-user.target

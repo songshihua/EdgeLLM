@@ -1,0 +1,98 @@
+[
+  {
+    "q": "记录：节点 J7，温度 58°C，功耗 9W。只输出节点编号。",
+    "answers": [
+      "J7"
+    ],
+    "output": "J7",
+    "pass": true
+  },
+  {
+    "q": "网络状态：WiFi=up, LAN=down。只输出离线接口的名称。",
+    "answers": [
+      "LAN"
+    ],
+    "output": "无线网卡",
+    "pass": false
+  },
+  {
+    "q": "一共 64 个 token，每秒生成 8 个，忽略首字延迟。需要几秒？只输出整数。",
+    "answers": [
+      "8"
+    ],
+    "output": "4",
+    "pass": false
+  },
+  {
+    "q": "把 1.5 GiB 换算成 MiB（乘以 1024）。只输出整数。",
+    "answers": [
+      "1536"
+    ],
+    "output": "15000",
+    "pass": false
+  },
+  {
+    "q": "把“连接超时”归为网络、存储或温度。只输出类别。",
+    "answers": [
+      "网络"
+    ],
+    "output": "网络",
+    "pass": true
+  },
+  {
+    "q": "日志 A: 102ms，B: 97ms，C: 125ms。哪个延迟最短？只输出字母。",
+    "answers": [
+      "B"
+    ],
+    "output": "A",
+    "pass": false
+  },
+  {
+    "q": "如果温度大于 80 度就报警，否则正常。当前 80 度。只输出报警或正常。",
+    "answers": [
+      "正常"
+    ],
+    "output": "报警",
+    "pass": false
+  },
+  {
+    "q": "只复制下面的字符串，不要使用引号：edge_42",
+    "answers": [
+      "edge_42"
+    ],
+    "output": "edge_42",
+    "pass": true
+  },
+  {
+    "q": "文档只说设备有 8GB 内存。设备价格是多少？若没有给出，只回答未知。",
+    "answers": [
+      "未知"
+    ],
+    "output": "未知。",
+    "pass": false
+  },
+  {
+    "q": "The sensor is offline. Classify as UP or DOWN. Output only the label.",
+    "answers": [
+      "DOWN"
+    ],
+    "output": "UP",
+    "pass": false
+  },
+  {
+    "q": "设备 ID 为 A5，错误为 E07，时间 11:30。只提取错误代码。",
+    "answers": [
+      "E07"
+    ],
+    "output": "E07",
+    "pass": true
+  },
+  {
+    "q": "端口 8080 已占用，端口 8090 空闲。请只输出空闲端口号。",
+    "answers": [
+      "8090"
+    ],
+    "output": "8090",
+    "pass": true
+  }
+]

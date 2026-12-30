@@ -1,0 +1,14 @@
+__pycache__/
+var/
+runs/
+*.zip
+*.gguf
+*.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.py[cod]
+node_modules/

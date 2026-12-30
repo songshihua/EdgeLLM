@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+# The published quality samples hash the original CRLF bytes of this file.
+JetsonPro/09_fielddesk/router.py -text -eol
+*.png binary
+*.jpg binary
+*.gguf binary
+*.onnx binary

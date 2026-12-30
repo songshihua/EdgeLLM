@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>值班台 · 工单复核</title><link rel="stylesheet" href="/desk.css"><script defer src="/desk.js"></script></head>
+<body><header><b>FIELD / 01　车间值班台</b><span id="mode"></span>
+<form id="login"><input aria-label="复核令牌" type="password" id="token" placeholder="粘贴本次复核令牌" required><button>连接</button></form></header>
+<main><div id="msg" role="status">本地教学站 · 所有建议均需人工复核</div>
+<section id="stats"></section>
+<div class="layout">
+<article><h2>记录异常</h2><form id="create">
+<label>事件号<input name="event" required></label>
+<label>工位<input name="asset" value="CAM-01" required></label>
+<label>代码<input name="code" value="E11" required></label>
+<label>现场描述<textarea name="note" maxlength="300" required>成像模糊，标签难以辨认。</textarea></label>
+<button>登记工单</button></form><p>模拟设备 CAM、BELT、SCAN。同一事件重传时保留原事件号。</p></article>
+<article><h2>工单队列</h2><select id="filter" aria-label="状态筛选"><option value="">全部状态</option></select>
+<div id="list"></div><button id="first">最新</button> <button id="more">更早</button></article>
+<article><h2>证据与复核</h2><div id="detail">选择一张工单查看来源、处理结果与历史。</div>
+<form id="decision" hidden><select id="team" aria-label="人工指派"><option value="">人工选择班组</option><option value="NET">网络</option><option value="MECH">机械</option><option value="VISION">视觉</option></select>
+<textarea id="comment" placeholder="填写依据、重试原因或完工记录" required maxlength="240"></textarea><button id="action"></button> <button type="button" id="dismiss" hidden>无需派单</button></form>
+<div id="history"></div></article></div></main></body></html>
